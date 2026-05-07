@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mws/hero",
+	"title": "Hero",
+	"description": "A configurable hero section with heading, subheading, CTA, and background image.",
+	"category": "mws-blocks",
+	"icon": "cover-image",
+	"keywords": ["hero", "banner", "intro"],
+	"supports": {
+		"anchor": true,
+		"align": ["wide", "full"],
+		"jsx": true
+	},
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	}
+}

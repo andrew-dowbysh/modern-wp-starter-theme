@@ -1,0 +1,67 @@
+@use 'variables' as *;
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	font-family: $font-sans;
+	font-size: 1rem;
+	line-height: 1.6;
+	color: $color-text;
+	background: $color-bg;
+}
+
+img,
+picture,
+svg,
+video {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+a {
+	color: $color-accent;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		text-decoration: underline;
+	}
+}
+
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	width: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	word-wrap: normal !important;
+}
+
+.skip-link {
+	position: absolute;
+	top: -100px;
+	left: 0;
+	background: $color-accent;
+	color: #fff;
+	padding: 0.5rem 1rem;
+	z-index: 999;
+
+	&:focus {
+		top: 0;
+	}
+}

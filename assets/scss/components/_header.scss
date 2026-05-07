@@ -1,0 +1,39 @@
+@use '../variables' as *;
+
+.site-header {
+	border-bottom: 1px solid $color-border;
+	background: $color-bg;
+	position: sticky;
+	top: 0;
+	z-index: 50;
+
+	&__inner {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		max-width: $container-max;
+		margin-inline: auto;
+		padding: 1rem $gutter;
+	}
+}
+
+.site-title {
+	font-weight: 700;
+	font-size: 1.25rem;
+	color: $color-text;
+}
+
+.site-nav {
+	&__list {
+		display: flex;
+		gap: 1.5rem;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+
+		a {
+			color: $color-text;
+			font-weight: 500;
+		}
+	}
+}

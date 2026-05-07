@@ -1,0 +1,18 @@
+{
+	"name": "modern-wp-starter",
+	"version": "1.0.0",
+	"description": "A modern WordPress starter theme with Vite, SCSS, and ACF Blocks.",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview"
+	},
+	"devDependencies": {
+		"sass": "^1.77.0",
+		"vite": "^5.4.0"
+	},
+	"author": "Andrey Dovbysh",
+	"license": "MIT"
+}
